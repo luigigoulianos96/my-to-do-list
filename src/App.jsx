@@ -94,8 +94,8 @@ export default function App() {
             value={form.description}
             onChange={HandleChange}
           />
+          <Title> Select a Due Date</Title>
           <Input
-            placeholder="Select a Due Date"
             type="date"
             name="dueDate"
             value={form.dueDate}
